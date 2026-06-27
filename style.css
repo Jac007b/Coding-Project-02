@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+
+/*Header*/
+
+header {
+    text-align: center;
+}
+
+
+
+/*Product container*/
+
+#product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+
+/*Product cards*/
+
+.product-card {
+
+    border: 1px solid black;
+    padding: 15px;
+    width: 200px;
+
+    transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+
+
+/*Hover effect*/
+
+.product-card:hover {
+
+    transform: scale(1.05);
+
+    box-shadow: 0px 5px 10px gray;
+
+}
+
+
+
+/*Images*/
+
+.product-card img {
+
+    width: 100%;
+
+}
+
+.product-card img {
+
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+
+}
